@@ -1,4 +1,4 @@
-# Data & Analytics Portfolio
+# Data Analytics Portfolio
 
 **John Reuel Mangoba** · Business Intelligence & Data Analytics  
 Building decision-ready SQL data models and Power BI reporting systems focused on financial impact, data integrity, and operational triage.
