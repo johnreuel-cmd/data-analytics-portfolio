@@ -14,7 +14,7 @@ Building decision-ready SQL data models and Power BI reporting systems focused o
 
 *An executive decision-support system built to guide budget allocation between hiring and retention using hard financial exposure instead of headcount volume alone.*
 
-![Workforce Economics Summary Page](link-to-summary-screenshot.png)
+![Workforce Economics Summary Page]([link-to-summary-screenshot.png](https://github.com/johnreuel-cmd/northstar-workforce-economics/blob/main/documentation/dashboard_preview/p1_summary.png))
 
 **The Business Problem**  
 When attrition rises and open roles stall, leadership defaults to blanket pay increases or unfocused recruiting sprints. This project answers a sharper question: **where does the next peso of budget buy the most impact—retaining at-risk talent or accelerating recruiting—and which departments actually warrant action?**
